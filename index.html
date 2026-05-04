@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de RPM</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Calculadora de RPM</h1>
+
+        <h3>Insira a Velocidade de Corte (VC)</h3>
+        <input type="number" id="vc">
+
+        <h3>Insira o Maior Diâmetro (Ø)</h3>
+        <input type="number" id="diametro">
+
+        <button onclick="calcularRPM()">Calcular</button>
+
+        <p id="resultado"></p>
+    </div>
+
+</body>
+</html>
